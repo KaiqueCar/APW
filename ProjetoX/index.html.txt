@@ -1,0 +1,10 @@
+<html>
+ <head>Crud</crud>
+<body>
+   <form action='selecionar' method="get">
+
+      <butthon type="submit">Selecionar</butthon>
+
+   </form>
+</body>
+</html>
